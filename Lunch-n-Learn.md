@@ -8,5 +8,6 @@ Two important concepts:
 2. Squashing
   - `$: git rebase -i HEAD~[number of commits to go back]`
   - Can't delete all lines (won't work)
+  - `$: git commit --amend --no-edit`
 
 3. Chaining branches
