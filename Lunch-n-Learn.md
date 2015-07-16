@@ -4,7 +4,7 @@ Two important concepts:
 
 Need to discuss staging vs committing?
 
-Now: A word about rewriting history.
+Now: A word about rewriting history. (Spoiler: it's dangerous)
 
 1. Rebasing
   - `$: git pull --rebase [remote] [branch]`
