@@ -16,3 +16,8 @@ Now: A word about rewriting history. (Spoiler: it's dangerous)
   - `$: git commit --amend --no-edit`
 
 3. Chaining branches
+
+4. Long-running branches (e.g. ruby upgrade)
+  - Keep an eye on everything merged into master.
+  - Continually rebase.
+  - Ensure everyone knows to review PRs with long-running branch in mind.
