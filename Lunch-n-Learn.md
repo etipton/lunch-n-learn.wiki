@@ -5,6 +5,7 @@ Two important concepts:
 Need to discuss staging vs committing?
 
 Now: A word about rewriting history. (Spoiler: it's dangerous)
+  - Maybe we can [prevent force-pushing](https://gist.github.com/pixelhandler/5718585) to origin/master?
 
 1. Rebasing
   - `$: git pull --rebase [remote] [branch]`
