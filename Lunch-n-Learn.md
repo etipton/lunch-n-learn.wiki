@@ -2,6 +2,8 @@ Two important concepts:
   - Changesets
   - Order of commits
 
+Now: A word about rewriting history.
+
 1. Rebasing
   - `$: git pull --rebase [remote] [branch]`
 
