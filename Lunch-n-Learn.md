@@ -2,6 +2,8 @@ Two important concepts:
   - Changesets
   - Order of commits
 
+Need to discuss staging vs committing?
+
 Now: A word about rewriting history.
 
 1. Rebasing
