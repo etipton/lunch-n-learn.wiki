@@ -10,15 +10,17 @@ Now: A word about rewriting history. (Spoiler: it's dangerous)
 1. Rebasing
   - From remote: `$: git pull --rebase [remote] [branch]`
   - From local:  `$: git rebase [branch]`
+  - Fixing conflicts
+  - git reset --hard
 
-2. Squashing
+- Squashing
   - `$: git rebase -i HEAD~[number of commits to go back]`
   - Can't delete all lines (won't work)
   - `$: git commit --amend --no-edit`
 
-3. Chaining branches
+- Chaining branches
 
-4. Long-running branches (e.g. ruby upgrade)
+- Long-running branches (e.g. ruby upgrade)
   - Keep an eye on everything merged into master.
   - Continually rebase.
   - Ensure everyone knows to review PRs with long-running branch in mind.
